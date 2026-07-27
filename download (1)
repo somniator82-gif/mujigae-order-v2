@@ -1,0 +1,28 @@
+import type { Metadata, Viewport } from 'next';
+import './globals.css';
+
+export const metadata: Metadata = {
+  title: 'MUJIGAE - 무지개 온천천카페거리점',
+  description: '부산에서 가장 가까운 일본 - 온천천카페거리 수제버거 & 파스타 모바일 주문',
+};
+
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  maximumScale: 1,
+  userScalable: false,
+};
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <html lang="ko">
+      <body className="min-h-screen bg-[#FDFBF7] text-[#1E3A2B] antialiased selection:bg-[#1E3A2B] selection:text-[#FDFBF7]">
+        {children}
+      </body>
+    </html>
+  );
+}
